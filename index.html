@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Park Chan Yeong Web Programming Assignment</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">Park Chan Yeong</div>
+            <button class="hamburger" id="hamburger-menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#rankings" class="nav-link">Movie Rankings</a></li>
+                <li><a href="#genres" class="nav-link">Movies by Genre</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section id="home" class="section home-section active-section">
+        <div class="container">
+            <div class="home-grid">
+                <div class="profile-image">
+                    <img src="images/IMG_8354.jpeg" alt="프로필 사진" class="profile-img">
+                </div>
+                <div class="home-content">
+                    <h1 class="title">About Me</h1>
+                    <p class="description">
+                        안녕하세요. 저는 강원대학교 컴퓨터공학과 2학년에 재학 중인 박찬영입니다.<br>
+                        저는 개발 외에도 다양한 분야에 관심이 많습니다. 특히 영화, 애니메이션, 게임과 같은 영상 문화 콘텐츠를 즐깁니다.<br>
+                        그래서 새로운 작품이 나오면 평점이나 관객들의 평가를 찾아보곤 합니다.<br>
+                        이러한 관심을 바탕으로 이번 웹프로그래밍 과제에서는 영화 정보를 한눈에 볼 수 있는 영화 추천 및 랭킹 사이트를 제작하게 되었습니다.<br>
+                        영화는 IMDb 사이트에서 랭킹과 평점을 토대로 가져왔으며 전체 평점 랭킹과 장르별로 탐색할 수 있도록 구성했습니다.<br>
+                        또한 제가 시청한 영화들은 밑에 저의 평점을 따로 매겼습니다. 앞으로도 다양한 분야에 관심을 가지고 열심히 공부하여 더 나은 개발자가 되도록 노력하겠습니다.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="rankings" class="section">
+        <div class="container">
+            <h2 class="section-title">Movie Rankings</h2>
+            <div class="ranking-grid" id="ranking-grid"></div>
+        </div>
+    </section>
+
+    <section id="genres" class="section">
+        <div class="container">
+            <h2 class="section-title">Movies by Genre</h2>
+            <div class="genre-tabs" id="genre-tabs"></div>
+            <div class="ranking-grid" id="genre-grid"></div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 Park Chan Yeong. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
